@@ -46,7 +46,7 @@ interface Puzzle {
 function workBudget(width: number, height: number): number {
   const cells = width * height;
   if (cells <= 800) return 60000; // 15-30 a side: probing cracks these fast
-  if (cells <= 2200) return 400000; // 40-50 a side: probing needs real work
+  if (cells <= 2200) return 200000; // 40-50 a side: practice's hardest needs 76k; cap the burn so two hard ones cannot eat the wall
   return 50000; // 60-70 a side: probing finds almost nothing; cap the burn
 }
 
