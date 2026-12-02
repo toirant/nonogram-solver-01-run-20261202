@@ -44,7 +44,7 @@ within the 60-second wall.
 | i010 | 65×68 | unsolved (budget) |
 
 **Practice score: 600,000 / 1,000,000** (6 of 10 solved), whole set in
-~10 s locally, two runs byte-identical. The house baseline
+~7.6 s locally, two runs byte-identical. The house baseline
 (line-guess 1.0.0) scores 200,000 on the same set.
 
 The 60–70 puzzles are the hard tier: their lines admit so many placements
